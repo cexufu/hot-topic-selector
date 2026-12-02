@@ -4,9 +4,9 @@
 
 > **AI驱动的热点选题助手** - 从全网热点到可执行选题方案，只需5分钟
 
-[![Stars](https://img.shields.io/github/stars/yourusername/hot-topic-selector?style=social)](https://github.com/yourusername/hot-topic-selector/stargazers)
-[![Forks](https://img.shields.io/github/forks/yourusername/hot-topic-selector?style=social)](https://github.com/yourusername/hot-topic-selector/network/members)
-[![License](https://img.shields.io/github/license/yourusername/hot-topic-selector)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/cexufu/hot-topic-selector?style=social)](https://github.com/cexufu/hot-topic-selector/stargazers)
+[![Forks](https://img.shields.io/github/forks/cexufu/hot-topic-selector?style=social)](https://github.com/cexufu/hot-topic-selector/network/members)
+[![License](https://img.shields.io/github/license/cexufu/hot-topic-selector)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
 
 [English](#english) | [中文](#中文)
@@ -138,7 +138,7 @@ Hot Topic Selector 帮你：
 
 ```bash
 # 克隆仓库
-git clone https://github.com/yourusername/hot-topic-selector.git
+git clone https://github.com/cexufu/hot-topic-selector.git
 cd hot-topic-selector
 
 # 使用 Docker 运行
@@ -157,7 +157,7 @@ docker logs -f hot-topic-selector
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/yourusername/hot-topic-selector.git
+git clone https://github.com/cexufu/hot-topic-selector.git
 cd hot-topic-selector
 
 # 2. 安装依赖
@@ -273,7 +273,7 @@ nodes:
 
 <div align="center">
 
-![Star History Chart](https://api.star-history.com/svg?repos=yourusername/hot-topic-selector&type=Date)
+![Star History Chart](https://api.star-history.com/svg?repos=cexufu/hot-topic-selector&type=Date)
 
 </div>
 
@@ -309,8 +309,8 @@ nodes:
 
 ## 📮 联系方式
 
-- 作者：Your Name
-- 邮箱：your.email@example.com
+- 作者：Cexu (Tony) Fu
+- 邮箱：fucx9501@outlook.com
 - 微博：@yourhandle
 - 微信：yourwechatid
 
@@ -333,9 +333,9 @@ nodes:
 
 > **AI-Powered Hot Topic Assistant** - From trending topics to actionable content strategies in 5 minutes
 
-[![Stars](https://img.shields.io/github/stars/yourusername/hot-topic-selector?style=social)](https://github.com/yourusername/hot-topic-selector/stargazers)
-[![Forks](https://img.shields.io/github/forks/yourusername/hot-topic-selector?style=social)](https://github.com/yourusername/hot-topic-selector/network/members)
-[![License](https://img.shields.io/github/license/yourusername/hot-topic-selector)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/cexufu/hot-topic-selector?style=social)](https://github.com/cexufu/hot-topic-selector/stargazers)
+[![Forks](https://img.shields.io/github/forks/cexufu/hot-topic-selector?style=social)](https://github.com/cexufu/hot-topic-selector/network/members)
+[![License](https://img.shields.io/github/license/cexufu/hot-topic-selector)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
 
 </div>
@@ -465,7 +465,7 @@ Each topic includes:
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/hot-topic-selector.git
+git clone https://github.com/cexufu/hot-topic-selector.git
 cd hot-topic-selector
 
 # Run with Docker
@@ -484,7 +484,7 @@ docker logs -f hot-topic-selector
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/yourusername/hot-topic-selector.git
+git clone https://github.com/cexufu/hot-topic-selector.git
 cd hot-topic-selector
 
 # 2. Install dependencies
@@ -600,7 +600,7 @@ nodes:
 
 <div align="center">
 
-![Star History Chart](https://api.star-history.com/svg?repos=yourusername/hot-topic-selector&type=Date)
+![Star History Chart](https://api.star-history.com/svg?repos=cexufu/hot-topic-selector&type=Date)
 
 </div>
 
@@ -636,8 +636,8 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 📮 Contact
 
-- Author: Your Name
-- Email: your.email@example.com
+- Author: Cexu (Tony) Fu
+- Email: fucx9501@outlook.com
 - Twitter: @yourhandle
 - WeChat: yourwechatid
 
